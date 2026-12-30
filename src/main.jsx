@@ -65,7 +65,7 @@ function Intro({ onEnter }) {
         <div className="vertical-code">01001000 / 01000001 / 01000011 / 01001011</div>
         <div className="portrait-frame">
           <div className="portrait-top"><span>SUBJECT DETECTED</span><span>● LIVE</span></div>
-          <img src="/bhupati-profile.webp" alt="Bhupati Hemagirisai"/>
+          <img src={`${import.meta.env.BASE_URL}bhupati-profile.webp`} alt="Bhupati Hemagirisai"/>
           <div className="portrait-bottom"><span>BH / 001</span><span>IDENTITY VERIFIED</span></div>
         </div>
         <div className="comet-field" aria-hidden="true">
@@ -74,9 +74,6 @@ function Intro({ onEnter }) {
           <i className="particle particle-one"/><i className="particle particle-two"/>
           <i className="particle particle-three"/><i className="particle particle-four"/>
           <i className="particle particle-five"/><i className="particle particle-six"/>
-        </div>
-        <div className="art-stamp" aria-label="The Verse is yours">
-          <span>THE</span><b>VERSE</b><small>IS YOURS</small>
         </div>
         <div className="coordinate coord-a">16° 30' N<br/>80° 38' E</div>
         <div className="coordinate coord-b">SIGNAL<br/>STABLE_</div>
@@ -138,7 +135,7 @@ function App() {
             </div>
             <div className="home-portrait-wrap">
               <div className="portrait-backdrop"/>
-              <div className="hero-photo"><img src="/bhupati-profile.webp" alt="Bhupati Hemagirisai"/></div>
+              <div className="hero-photo"><img src={`${import.meta.env.BASE_URL}bhupati-profile.webp`} alt="Bhupati Hemagirisai"/></div>
               <div className="photo-caption"><span>FIG. 01</span><b>THE HUMAN<br/>BEHIND THE FIREWALL</b></div>
               <div className="photo-cross">✳</div>
               <div className="photo-coordinate">IDENTITY<br/>CONFIRMED_</div>
